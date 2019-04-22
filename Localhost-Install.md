@@ -11,9 +11,9 @@ For details on installing these prerequisites, visit the developers documentatio
 
 To start the ParaDB and Blast containers on localhost, run the following commands:
 
-$ git clone </br>
-$ cd </br>
-$ docker-compose up -d </br>
+git clone
+cd
+docker-compose up -d
 
 ## Configuring the local hosts
 
