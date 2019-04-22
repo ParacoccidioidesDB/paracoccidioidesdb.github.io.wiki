@@ -21,4 +21,4 @@ An additional step must be performed for local ParaDB operation. The operating s
 
 Open the hosts file of your operating system with a text editor and add the following line (in Linux, the file will be in / etc / hosts):
 
-127.0.1.1                   paracoccidioides.com
+127.0.1.1          {tab}         paracoccidioides.com
