@@ -32,3 +32,5 @@ Open the hosts file of your operating system with a text editor and add the foll
 ```
 
 **Note:** Use a *tab* for the spacing between IP and Host.
+
+---
